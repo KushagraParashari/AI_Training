@@ -1,0 +1,16 @@
+fruits = ["apple","mango","banana","orange"]
+print(fruits[1:3])
+print(fruits[:2])
+print(fruits[::2])
+print(fruits[::-1])
+fruits[1] = "graph"
+fruits.pop()
+print(fruits)
+
+print(fruits.index("banana"))
+print(fruits.count("banana"))
+num=[0,1,2,3,4,5,7,8,4]
+num.sort()
+print(num)
+
+
