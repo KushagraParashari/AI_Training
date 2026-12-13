@@ -23,7 +23,6 @@ class EmployeeBase(BaseModel):
     salary : int=Field(
         gt=0,
         
-
     )
 
     city : str= Field(

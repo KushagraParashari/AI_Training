@@ -31,6 +31,7 @@ SessionLocal = sessionmaker(
     autoflush = True
 )
 
+
 #base clas for models
 Base = declarative_base()
 
@@ -41,4 +42,5 @@ def get_db():
         yield db
     finally:
         db.close()
+
 

@@ -22,7 +22,7 @@ def create_employee(request: EmployeeCreate, db: Session):
         db.add(employee)
         db.commit()
         db.refresh(employee)
-
+        print("1")
         return employee
 
 def all_employee(db: Session):
@@ -40,6 +40,23 @@ def update_employee(db:Session, employee_id: int, employee_data: EmployeeCreate)
       db.commit()
       db.refresh(employee)
       return employee
+
+
+
+def get_employee_by_id(db: Session, employee_id: int):
+
+    employee = db.query(Employee).filter(
+        Employee.employee_id == employee_id
+    ).first()
+
+    if not employee:
+        raise HTTPException(
+            status_code=404,
+            detail="Employee not found"
+        )
+
+    return employee
+
 
 
 

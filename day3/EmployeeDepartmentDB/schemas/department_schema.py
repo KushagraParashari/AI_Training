@@ -23,6 +23,11 @@ class DepartmentCreate(DepartmentBase):
 
 class DepartmentResponse(DepartmentBase):
     department_id: int
+    employee_id: int = Field(gt=0)
     model_config= ConfigDict(
         from_attributes=True
     )
+
+
+
+
