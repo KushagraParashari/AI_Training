@@ -1,0 +1,5 @@
+trainee_id,trainee_name,email,city,batch,joining_date,python_marks,sql_marks,fastapi_marks,attendance,assignment_marks
+TR003,Amit Kumar,amit@example.com,Delhi,B2,2026-12-01,75,,70,85,80
+TR004,Neha Gupta,nehagmail.com,Pune,B2,2026-01-12,80,85.0,90,90,85
+TR005,Karan Verma,karan@example.com, Pune ,B1,2026-01-12,110,70.0,80,90,75
+TR008,Simran Kaur,simran@example.com,Noida,B2,,85,90.0,88,95,92
