@@ -8,6 +8,10 @@ from services.explore_data import explore_data
 from services.clean_data import clean_data
 from services.validate_data import validate_data
 from services.transform_data import transfrom_data
+from services.load_data import load_data
+from services.save_data import save_data
+
+
 file_path = "D:/ai training/day5/CoforgeTraineeETL/data/trainee.csv"
 df = extract_data(file_path)
 #explore_data(df)
@@ -26,4 +30,5 @@ if trans_df.empty:
 
 
 print("transform data \n", trans_df)
-
+save_data(trans_df)
+load_data(trans_df)

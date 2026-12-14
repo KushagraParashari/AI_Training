@@ -1,0 +1,88 @@
+2026-12-14 22:58:05,026 - INFO - Extraced 50 records 
+2026-12-14 22:58:59,406 - INFO - Extraced 50 records 
+2026-12-14 22:59:19,806 - INFO - Extraced 50 records 
+2026-12-14 22:59:19,848 - INFO - data exploration complete
+2026-12-14 23:40:43,953 - INFO - Extraced 50 records 
+2026-12-14 23:40:43,998 - INFO - removed  duplictes
+2026-12-14 23:40:43,998 - INFO - data cleaning complete
+2026-12-14 23:44:57,441 - INFO - Extraced 50 records 
+2026-12-14 23:44:57,474 - INFO - removed  duplictes
+2026-12-14 23:44:57,474 - INFO - data cleaning complete
+2026-12-15 00:03:37,591 - INFO - Extraced 50 records 
+2026-12-15 00:03:37,617 - INFO - removed  duplictes
+2026-12-15 00:03:37,617 - INFO - data cleaning complete
+2026-12-15 00:03:37,664 - INFO - valid record 32
+2026-12-15 00:03:37,669 - WARNING - rejected records 15
+2026-12-15 00:38:49,214 - INFO - Extraced 50 records 
+2026-12-15 00:38:49,253 - INFO - removed  duplictes
+2026-12-15 00:38:49,253 - INFO - data cleaning complete
+2026-12-15 00:38:49,296 - INFO - valid record 32
+2026-12-15 00:38:49,296 - WARNING - rejected records 15
+2026-12-15 00:42:10,312 - INFO - Extraced 50 records 
+2026-12-15 00:42:10,340 - INFO - removed  duplictes
+2026-12-15 00:42:10,340 - INFO - data cleaning complete
+2026-12-15 00:42:10,388 - INFO - valid record 32
+2026-12-15 00:42:10,388 - WARNING - rejected records 15
+2026-12-15 00:42:26,231 - INFO - Extraced 50 records 
+2026-12-15 00:42:26,265 - INFO - removed  duplictes
+2026-12-15 00:42:26,265 - INFO - data cleaning complete
+2026-12-15 00:42:26,307 - INFO - valid record 32
+2026-12-15 00:42:26,307 - WARNING - rejected records 15
+2026-12-15 00:46:05,350 - INFO - Extraced 50 records 
+2026-12-15 00:46:05,387 - INFO - removed  duplictes
+2026-12-15 00:46:05,387 - INFO - data cleaning complete
+2026-12-15 00:46:05,432 - INFO - valid record 32
+2026-12-15 00:46:05,433 - WARNING - rejected records 15
+2026-12-15 00:49:11,710 - INFO - Extraced 50 records 
+2026-12-15 00:49:11,742 - INFO - removed  duplictes
+2026-12-15 00:49:11,742 - INFO - data cleaning complete
+2026-12-15 00:49:11,792 - INFO - valid record 32
+2026-12-15 00:49:11,792 - WARNING - rejected records 15
+2026-12-15 00:50:59,723 - INFO - Extraced 50 records 
+2026-12-15 00:50:59,754 - INFO - removed  duplictes
+2026-12-15 00:50:59,754 - INFO - data cleaning complete
+2026-12-15 00:50:59,802 - INFO - valid record 32
+2026-12-15 00:50:59,802 - WARNING - rejected records 15
+2026-12-15 00:50:59,845 - INFO - date transformation completed
+2026-12-15 00:52:56,884 - INFO - Extraced 50 records 
+2026-12-15 00:52:56,913 - INFO - removed  duplictes
+2026-12-15 00:52:56,913 - INFO - data cleaning complete
+2026-12-15 00:52:56,940 - INFO - valid record 32
+2026-12-15 00:52:56,940 - WARNING - rejected records 15
+2026-12-15 00:52:56,987 - INFO - date transformation completed
+2026-12-15 00:52:57,033 - INFO - cleaned csv file created
+2026-12-15 00:54:00,295 - INFO - Extraced 50 records 
+2026-12-15 00:54:00,344 - INFO - removed  duplictes
+2026-12-15 00:54:00,344 - INFO - data cleaning complete
+2026-12-15 00:54:00,396 - INFO - valid record 32
+2026-12-15 00:54:00,396 - WARNING - rejected records 15
+2026-12-15 00:54:00,432 - INFO - date transformation completed
+2026-12-15 00:54:00,473 - INFO - cleaned csv file created
+2026-12-15 01:00:01,282 - INFO - Extraced 50 records 
+2026-12-15 01:00:01,314 - INFO - removed  duplictes
+2026-12-15 01:00:01,314 - INFO - data cleaning complete
+2026-12-15 01:00:01,351 - INFO - valid record 32
+2026-12-15 01:00:01,351 - WARNING - rejected records 15
+2026-12-15 01:00:01,382 - INFO - date transformation completed
+2026-12-15 01:00:01,423 - INFO - cleaned csv file created
+2026-12-15 01:01:36,405 - INFO - Extraced 50 records 
+2026-12-15 01:01:36,455 - INFO - removed  duplictes
+2026-12-15 01:01:36,455 - INFO - data cleaning complete
+2026-12-15 01:01:36,560 - INFO - valid record 32
+2026-12-15 01:01:36,560 - WARNING - rejected records 15
+2026-12-15 01:01:36,618 - INFO - date transformation completed
+2026-12-15 01:01:36,682 - INFO - cleaned csv file created
+2026-12-15 01:07:03,933 - INFO - Extraced 50 records 
+2026-12-15 01:07:03,965 - INFO - removed  duplictes
+2026-12-15 01:07:03,965 - INFO - data cleaning complete
+2026-12-15 01:07:04,011 - INFO - valid record 32
+2026-12-15 01:07:04,011 - WARNING - rejected records 15
+2026-12-15 01:07:04,054 - INFO - date transformation completed
+2026-12-15 01:07:04,110 - INFO - cleaned csv file created
+2026-12-15 01:10:32,458 - INFO - Extraced 50 records 
+2026-12-15 01:10:32,484 - INFO - removed  duplictes
+2026-12-15 01:10:32,484 - INFO - data cleaning complete
+2026-12-15 01:10:32,519 - INFO - valid record 32
+2026-12-15 01:10:32,519 - WARNING - rejected records 15
+2026-12-15 01:10:32,555 - INFO - date transformation completed
+2026-12-15 01:10:32,614 - INFO - cleaned csv file created
