@@ -86,3 +86,10 @@
 2026-12-15 01:10:32,519 - WARNING - rejected records 15
 2026-12-15 01:10:32,555 - INFO - date transformation completed
 2026-12-15 01:10:32,614 - INFO - cleaned csv file created
+2026-12-15 10:30:25,236 - INFO - Extraced 50 records 
+2026-12-15 10:30:25,337 - INFO - removed  duplictes
+2026-12-15 10:30:25,337 - INFO - data cleaning complete
+2026-12-15 10:30:25,435 - INFO - valid record 32
+2026-12-15 10:30:25,435 - WARNING - rejected records 15
+2026-12-15 10:30:25,589 - INFO - date transformation completed
+2026-12-15 10:30:25,637 - INFO - cleaned csv file created
